@@ -1,5 +1,7 @@
 # Ledger & Loom — Agent-First Commerce SDK & 38-SKU Superstore
 
+> **Launch Special:** Humans checking out via Stripe can use code **`LAUNCH25`** for **25% OFF** all 38 SKUs (18 US/CA dropship kits, 7 zero-subscription offline software apps, and 13 Financial OS/vaults).
+
 [![OpenAPI 3.1](https://img.shields.io/badge/OpenAPI-3.1-112A24)](https://ledger-and-loom.vercel.app/openapi.json)
 [![Agent Commerce v1](https://img.shields.io/badge/Protocol-agent--commerce%2Fv1-B88A44)](https://ledger-and-loom.vercel.app/.well-known/agent-commerce.json)
 [![USDC Rails](https://img.shields.io/badge/USDC-Base%20%7C%20Arbitrum%20%7C%20Ethereum-10b981)](https://ledger-and-loom.vercel.app/agent-api/)
@@ -39,4 +41,4 @@ curl -s -X POST "https://ledger-and-loom.vercel.app/api/agent-quote/" \
 - **OpenAPI 3.1 Spec:** https://ledger-and-loom.vercel.app/openapi.json
 - **LLMs Index:** https://ledger-and-loom.vercel.app/llms.txt
 - **Free Browser Financial Calculators:** https://ledger-and-loom.vercel.app/tools/
-- **Sister Studios:** [Koma & Ink Indie Manga](https://koma-and-ink.vercel.app/) · [Hearth & Line Press](https://hearthandline-press.vercel.app/)
+- **Sister Studios:** [Koma & Ink Indie Manga](https://komaandink.com/) · [Hearth & Line Press](https://hearthandlinepress.com/)
