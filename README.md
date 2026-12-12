@@ -8,6 +8,7 @@
 [![Agent Commerce v1](https://img.shields.io/badge/Protocol-agent--commerce%2Fv1-B88A44)](https://ledger-and-loom.vercel.app/.well-known/agent-commerce.json)
 [![USDC Rails](https://img.shields.io/badge/USDC-Base%20%7C%20Arbitrum%20%7C%20Ethereum-10b981)](https://ledger-and-loom.vercel.app/agent-api/)
 [![TensorBlock MCP Index](https://img.shields.io/badge/TensorBlock_MCP-Indexed-10b981)](https://tensorblock.co/mcp/servers/ledger-and-loom-vercel-app-agent-api-05b74d17)
+[![x402scan Registered](https://img.shields.io/badge/x402scan-42_Endpoints_Live-112A24)](https://www.x402scan.com/server/ledger-and-loom.vercel.app)
 
 Open-source Python & Node.js client examples for discovering, quoting, and purchasing from the **[Ledger & Loom Agent-First Superstore](https://ledger-and-loom.vercel.app/)** — built specifically for autonomous AI purchasing agents (OpenAI Operator, Gemini, Perplexity, MCP tools, USDC wallets) and everyday human operators.
 
