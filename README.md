@@ -26,6 +26,12 @@ Ledger & Loom now exposes a zero-auth **Remote Streamable-HTTP MCP Server**, rea
 | **Google A2A Agent Card (Hearth & Line Press — 21 SKUs)** | `https://hearthandlinepress.com/.well-known/agent.json` |
 | **Google A2A Agent Card (Koma & Ink Manga — 11 SKUs)** | `https://komaandink.com/.well-known/agent.json` |
 
+
+### All 3 Live x402scan Registered Storefronts (`70` Paid Base Mainnet USDC SKUs / `76` Resources)
+- **Ledger & Loom Superstore (38 SKUs, `$24–$349`):** https://www.x402scan.com/server/ledger-and-loom.vercel.app
+- **Hearth & Line Press (21 SKUs, `$6.99–$49.99`):** https://www.x402scan.com/server/hearthandlinepress.com
+- **Koma & Ink Manga Press (11 SKUs, `$7.99–$44.99`):** https://www.x402scan.com/server/komaandink.com
+
 ### Connect Any MCP Client (`mcp.json`)
 
 ```json
