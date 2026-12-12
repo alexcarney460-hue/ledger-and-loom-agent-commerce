@@ -10,6 +10,50 @@
 
 Open-source Python & Node.js client examples for discovering, quoting, and purchasing from the **[Ledger & Loom Agent-First Superstore](https://ledger-and-loom.vercel.app/)** — built specifically for autonomous AI purchasing agents (OpenAI Operator, Gemini, Perplexity, MCP tools, USDC wallets) and everyday human operators.
 
+## Remote MCP Server + Coinbase x402 (Base USDC) + Google A2A Quickstart
+
+Ledger & Loom now exposes a zero-auth **Remote Streamable-HTTP MCP Server**, real **Coinbase x402 (`HTTP 402 Payment Required`) Base mainnet USDC** endpoints, and **Google A2A Protocol Agent Cards** across our entire 3-store portfolio (`70` SKUs total):
+
+| Protocol / Surface | Live Production Endpoint |
+| --- | --- |
+| **Remote Streamable-HTTP MCP Server** (5 tools, no auth) | `https://ledger-and-loom.vercel.app/api/mcp/` |
+| **MCP Discovery Manifest** | `https://ledger-and-loom.vercel.app/.well-known/mcp.json` |
+| **Coinbase x402 Index (38 SKUs, Base USDC)** | `https://ledger-and-loom.vercel.app/api/x402/` |
+| **Coinbase x402 Discovery Manifest** | `https://ledger-and-loom.vercel.app/.well-known/x402.json` |
+| **Google A2A Agent Card (Ledger & Loom — 38 SKUs)** | `https://ledger-and-loom.vercel.app/.well-known/agent.json` |
+| **Google A2A Agent Card (Hearth & Line Press — 21 SKUs)** | `https://hearthandlinepress.com/.well-known/agent.json` |
+| **Google A2A Agent Card (Koma & Ink Manga — 11 SKUs)** | `https://komaandink.com/.well-known/agent.json` |
+
+### Connect Any MCP Client (`mcp.json`)
+
+```json
+{
+  "mcpServers": {
+    "ledger-and-loom": {
+      "type": "http",
+      "url": "https://ledger-and-loom.vercel.app/api/mcp/"
+    }
+  }
+}
+```
+
+Available MCP tools:
+- `search_catalog` — Filter all 38 SKUs (US/CA dropship kits, offline standalone desktop software, 2027 Financial OS workbooks) by keyword, category, price, or shipping requirement.
+- `get_agent_quote` — Generate a live quote with BOTH an auto-discounted Stripe Checkout URL (`LAUNCH25` 25% OFF) and exact collision-free Base/Arbitrum/Ethereum USDC instructions.
+- `get_x402_payment_terms` — Return standard `x402Version: 1` Base mainnet USDC payment requirements for any SKU.
+- `verify_usdc_settlement` — Verify an on-chain ERC-20 USDC transfer + EIP-191 `personal_sign` claim to unlock signed 24h digital download URLs or queue US/CA dropship dispatch.
+- `list_portfolio_stores` — Discover all 3 live stores (`70` SKUs) and their `/llms.txt` + A2A Agent Cards.
+
+### Test Live HTTP `402 Payment Required` (Coinbase x402 on Base Mainnet)
+
+```bash
+# 1. Request payment requirements (returns HTTP 402 + X-Payment-Required + Base USDC payTo & micro-USDC)
+curl -i "https://ledger-and-loom.vercel.app/api/x402/?sku=soft-001-local-pdf-toolkit"
+
+# 2. Initialize Remote MCP server & list tools
+curl -s -X POST "https://ledger-and-loom.vercel.app/api/mcp/"   -H "Content-Type: application/json"   -d '{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}'
+```
+
 ## What You & Your Agents Can Buy (38 Live SKUs · Zero Subscriptions)
 
 ### 1. 18 Physical US/CA Dropship & Hybrid Kits (`$68`–`$349`)
