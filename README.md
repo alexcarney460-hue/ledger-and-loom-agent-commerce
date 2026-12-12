@@ -1,5 +1,7 @@
 # Ledger & Loom — Agent-First Commerce SDK & 38-SKU Superstore
 
+> **Christmas & 2027 Gift Sale (25% OFF):** Use code **`LAUNCH25`** at [ledger-and-loom.vercel.app](https://ledger-and-loom.vercel.app/bundles/) for **25% OFF** all 38 SKUs (7 instant zero-subscription offline apps, 8 zero-macro 2027 Financial OS workbooks & 18 US/CA holiday gift kits) — Stripe & Base USDC.
+
 > **Launch Special:** Humans checking out via Stripe can use code **`LAUNCH25`** for **25% OFF** all 38 SKUs (18 US/CA dropship kits, 7 zero-subscription offline software apps, and 13 Financial OS/vaults).
 
 [![OpenAPI 3.1](https://img.shields.io/badge/OpenAPI-3.1-112A24)](https://ledger-and-loom.vercel.app/openapi.json)
