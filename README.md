@@ -1,4 +1,6 @@
 # Ledger & Loom — Agent-First Commerce SDK & 38-SKU Superstore
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/ledger-and-loom-vercel-app-agent-api-05b74d17/badge.svg)](https://www.tensorblock.co/mcp/servers/ledger-and-loom-vercel-app-agent-api-05b74d17)
+
 
 > **Christmas & 2027 Gift Sale (25% OFF):** Use code **`LAUNCH25`** at [ledger-and-loom.vercel.app](https://ledger-and-loom.vercel.app/bundles/) for **25% OFF** all 38 SKUs (7 instant zero-subscription offline apps, 8 zero-macro 2027 Financial OS workbooks & 18 US/CA holiday gift kits) — Stripe & Base USDC.
 
