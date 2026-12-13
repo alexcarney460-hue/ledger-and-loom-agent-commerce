@@ -1,5 +1,7 @@
 # Ledger & Loom — Agent-First Commerce SDK & 38-SKU Superstore
 
+[![Ledger & Loom MCP connector](https://glama.ai/mcp/connectors/com.hearthandlinepress/ledger-and-loom/badges/score.svg)](https://glama.ai/mcp/connectors/com.hearthandlinepress/ledger-and-loom) [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-com.hearthandlinepress%2Fledger--and--loom-0ea5e9)](https://registry.modelcontextprotocol.io/v0.1/servers?search=hearthandlinepress) [![x402scan](https://img.shields.io/badge/x402scan-76%20Live%20Resources-10b981)](https://www.x402scan.com/server/ledger-and-loom.vercel.app)
+
 > **Christmas & 2027 Gift Sale (25% OFF):** Use code **`LAUNCH25`** at [ledger-and-loom.vercel.app](https://ledger-and-loom.vercel.app/bundles/) for **25% OFF** all 38 SKUs (7 instant zero-subscription offline apps, 8 zero-macro 2027 Financial OS workbooks & 18 US/CA holiday gift kits) — Stripe & Base USDC.
 
 > **Launch Special:** Humans checking out via Stripe can use code **`LAUNCH25`** for **25% OFF** all 38 SKUs (18 US/CA dropship kits, 7 zero-subscription offline software apps, and 13 Financial OS/vaults).
