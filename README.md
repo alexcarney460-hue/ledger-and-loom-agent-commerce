@@ -1,16 +1,16 @@
-# Ledger & Loom — Agent-First Commerce SDK & 38-SKU Superstore
+# Ledger & Loom — Agent-First Commerce SDK & 57-SKU All-Category Dropship & Agent-First Superstore
 
-[![Ledger & Loom MCP connector](https://glama.ai/mcp/connectors/com.hearthandlinepress/ledger-and-loom/badges/score.svg)](https://glama.ai/mcp/connectors/com.hearthandlinepress/ledger-and-loom) [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-com.hearthandlinepress%2Fledger--and--loom-0ea5e9)](https://registry.modelcontextprotocol.io/v0.1/servers?search=hearthandlinepress) [![x402scan](https://img.shields.io/badge/x402scan-76%20Live%20Resources-10b981)](https://www.x402scan.com/server/ledger-and-loom.vercel.app)
+[![Ledger & Loom MCP connector](https://glama.ai/mcp/connectors/com.hearthandlinepress/ledger-and-loom/badges/score.svg)](https://glama.ai/mcp/connectors/com.hearthandlinepress/ledger-and-loom) [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-com.hearthandlinepress%2Fledger--and--loom-0ea5e9)](https://registry.modelcontextprotocol.io/v0.1/servers?search=hearthandlinepress) [![x402scan](https://img.shields.io/badge/x402scan-111%20Live%20Resources-10b981)](https://www.x402scan.com/server/ledger-and-loom.vercel.app)
 
-> **Christmas & 2027 Gift Sale (25% OFF):** Use code **`LAUNCH25`** at [ledger-and-loom.vercel.app](https://ledger-and-loom.vercel.app/bundles/) for **25% OFF** all 38 SKUs (7 instant zero-subscription offline apps, 8 zero-macro 2027 Financial OS workbooks & 18 US/CA holiday gift kits) — Stripe & Base USDC.
+> **Christmas & 2027 Gift Sale (25% OFF):** Use code **`LAUNCH25`** at [ledger-and-loom.vercel.app](https://ledger-and-loom.vercel.app/bundles/) for **25% OFF** all 57 SKUs (36 physically shipped all-category dropship/hybrid bestsellers at `/supply/`, 8 offline standalone apps, 8 Financial OS workbooks, and 5 curated vaults) — Stripe & Base USDC.
 
-> **Launch Special:** Humans checking out via Stripe can use code **`LAUNCH25`** for **25% OFF** all 38 SKUs (18 US/CA dropship kits, 7 zero-subscription offline software apps, and 13 Financial OS/vaults).
+> **Launch Special:** Humans checking out via Stripe can use code **`LAUNCH25`** for **25% OFF** all 57 SKUs (36 physically shipped dropship/hybrid goods across 8 categories, 8 offline software apps, and 13 Financial OS workbooks/vaults).
 
 [![OpenAPI 3.1](https://img.shields.io/badge/OpenAPI-3.1-112A24)](https://ledger-and-loom.vercel.app/openapi.json)
 [![Agent Commerce v1](https://img.shields.io/badge/Protocol-agent--commerce%2Fv1-B88A44)](https://ledger-and-loom.vercel.app/.well-known/agent-commerce.json)
 [![USDC Rails](https://img.shields.io/badge/USDC-Base%20%7C%20Arbitrum%20%7C%20Ethereum-10b981)](https://ledger-and-loom.vercel.app/agent-api/)
 [![TensorBlock MCP Index](https://img.shields.io/badge/TensorBlock_MCP-Indexed-10b981)](https://tensorblock.co/mcp/servers/ledger-and-loom-vercel-app-agent-api-05b74d17)
-[![x402scan Registered](https://img.shields.io/badge/x402scan-76_Endpoints_Live-112A24)](https://www.x402scan.com/server/ledger-and-loom.vercel.app)
+[![x402scan Registered](https://img.shields.io/badge/x402scan-111_Resources_Live-112A24)](https://www.x402scan.com/server/ledger-and-loom.vercel.app)
 [![Official MCP Registry](https://img.shields.io/badge/Official_MCP_Registry-Active-2563eb)](https://registry.modelcontextprotocol.io/v0.1/servers?search=hearthandlinepress)
 
 Open-source Python & Node.js client examples for discovering, quoting, and purchasing from the **[Ledger & Loom Agent-First Superstore](https://ledger-and-loom.vercel.app/)** — built specifically for autonomous AI purchasing agents (OpenAI Operator, Gemini, Perplexity, MCP tools, USDC wallets) and everyday human operators.
@@ -29,20 +29,20 @@ curl -sS -i https://ledger-and-loom.vercel.app/api/x402/soft-009-agent-commerce-
 - [Get the starter kit — $0.74 with LAUNCH25](https://ledger-and-loom.vercel.app/software/soft-009-agent-commerce-starter-kit/?utm_source=github&utm_medium=readme&utm_campaign=wave19_astra)
 - [Agent API documentation](https://ledger-and-loom.vercel.app/agent-api/)
 
-The kit includes a Python MCP client, Node.js payment decoder, and structured 71-SKU JSON/CSV dataset (`$0.74` Stripe w/ `LAUNCH25` or `0.9940` Base USDC).
+The kit includes a Python MCP client, Node.js payment decoder, and structured 89-SKU portfolio catalog (`$0.74` Stripe w/ `LAUNCH25` or `0.9940` Base USDC).
 
 ## Try a Live $0.99 x402 Base USDC Test-Buy (`soft-009-agent-commerce-starter-kit`)
 
 - **x402 Endpoint (`HTTP 402`, `0.9940` Base Mainnet USDC):** `GET https://ledger-and-loom.vercel.app/api/x402/soft-009-agent-commerce-starter-kit`
 - **Stripe Checkout (`$0.74` w/ auto-applied `LAUNCH25`):** https://buy.stripe.com/dRmcN7fFGe7d9GD4Ad2oE18?prefilled_promo_code=LAUNCH25
-- **All 3 Glama Grade `A` Official MCP Registry Endpoints (71 SKUs, 15 Annotated Tools):**
-  - `https://ledger-and-loom.vercel.app/api/mcp` (`com.hearthandlinepress/ledger-and-loom` — 39 SKUs)
+- **All 3 Glama Grade `A` Official MCP Registry Endpoints (89 SKUs, 15 Annotated Tools):**
+  - `https://ledger-and-loom.vercel.app/api/mcp` (`com.hearthandlinepress/ledger-and-loom` — 57 SKUs, incl. 36 dropship/hybrid bestsellers at /supply/)
   - `https://hearthandlinepress.com/api/mcp` (`com.hearthandlinepress/hearth-and-line-press` — 21 SKUs)
   - `https://komaandink.com/api/mcp` (`com.komaandink/koma-and-ink-manga` — 11 SKUs)
 
 ## Remote MCP Server + Coinbase x402 (Base USDC) + Google A2A Quickstart
 
-Ledger & Loom now exposes a zero-auth **Remote Streamable-HTTP MCP Server**, real **Coinbase x402 (`HTTP 402 Payment Required`) Base mainnet USDC** endpoints, and **Google A2A Protocol Agent Cards** across our entire 3-store portfolio (`70` SKUs total):
+Ledger & Loom now exposes a zero-auth **Remote Streamable-HTTP MCP Server**, real **Coinbase x402 (`HTTP 402 Payment Required`) Base mainnet USDC** endpoints, and **Google A2A Protocol Agent Cards** across our entire 3-store portfolio (`89` SKUs total):
 
 | Protocol / Surface | Live Production Endpoint |
 | --- | --- |
