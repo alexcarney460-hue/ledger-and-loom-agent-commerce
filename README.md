@@ -15,6 +15,15 @@
 
 Open-source Python & Node.js client examples for discovering, quoting, and purchasing from the **[Ledger & Loom Agent-First Superstore](https://ledger-and-loom.vercel.app/)** — built specifically for autonomous AI purchasing agents (OpenAI Operator, Gemini, Perplexity, MCP tools, USDC wallets) and everyday human operators.
 
+## Try a Live $0.99 x402 Base USDC Test-Buy (`soft-009-agent-commerce-starter-kit`)
+
+- **x402 Endpoint (`HTTP 402`, `0.9940` Base Mainnet USDC):** `GET https://ledger-and-loom.vercel.app/api/x402/soft-009-agent-commerce-starter-kit`
+- **Stripe Checkout (`$0.74` w/ auto-applied `LAUNCH25`):** https://buy.stripe.com/dRmcN7fFGe7d9GD4Ad2oE18?prefilled_promo_code=LAUNCH25
+- **All 3 Glama Grade `A` Official MCP Registry Endpoints (71 SKUs, 15 Annotated Tools):**
+  - `https://ledger-and-loom.vercel.app/api/mcp` (`com.hearthandlinepress/ledger-and-loom` — 39 SKUs)
+  - `https://hearthandlinepress.com/api/mcp` (`com.hearthandlinepress/hearth-and-line-press` — 21 SKUs)
+  - `https://komaandink.com/api/mcp` (`com.komaandink/koma-and-ink-manga` — 11 SKUs)
+
 ## Remote MCP Server + Coinbase x402 (Base USDC) + Google A2A Quickstart
 
 Ledger & Loom now exposes a zero-auth **Remote Streamable-HTTP MCP Server**, real **Coinbase x402 (`HTTP 402 Payment Required`) Base mainnet USDC** endpoints, and **Google A2A Protocol Agent Cards** across our entire 3-store portfolio (`70` SKUs total):
