@@ -15,6 +15,22 @@
 
 Open-source Python & Node.js client examples for discovering, quoting, and purchasing from the **[Ledger & Loom Agent-First Superstore](https://ledger-and-loom.vercel.app/)** — built specifically for autonomous AI purchasing agents (OpenAI Operator, Gemini, Perplexity, MCP tools, USDC wallets) and everyday human operators.
 
+
+## Try a real x402 payment challenge
+
+Inspect the live payment requirements for free — zero wallet or spend required:
+
+```bash
+curl -sS -i https://ledger-and-loom.vercel.app/api/x402/soft-009-agent-commerce-starter-kit
+```
+
+- [Live HTTP 402 response](https://ledger-and-loom.vercel.app/api/x402/soft-009-agent-commerce-starter-kit) (`994000` micro-USDC = `0.9940` Base USDC)
+- [Quote-first Python playground (`try_wave19.py`)](https://gist.github.com/alexcarney460-hue/64a35dc54a36903b4edbb0400ecc994f)
+- [Get the starter kit — $0.74 with LAUNCH25](https://ledger-and-loom.vercel.app/software/soft-009-agent-commerce-starter-kit/?utm_source=github&utm_medium=readme&utm_campaign=wave19_astra)
+- [Agent API documentation](https://ledger-and-loom.vercel.app/agent-api/)
+
+The kit includes a Python MCP client, Node.js payment decoder, and structured 71-SKU JSON/CSV dataset (`$0.74` Stripe w/ `LAUNCH25` or `0.9940` Base USDC).
+
 ## Try a Live $0.99 x402 Base USDC Test-Buy (`soft-009-agent-commerce-starter-kit`)
 
 - **x402 Endpoint (`HTTP 402`, `0.9940` Base Mainnet USDC):** `GET https://ledger-and-loom.vercel.app/api/x402/soft-009-agent-commerce-starter-kit`
