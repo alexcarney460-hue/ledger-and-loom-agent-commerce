@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Zero-dependency Python 3 verifier for Coinbase x402 v2 (PAYMENT-REQUIRED) live endpoints."""
+"""Zero-dependency Python 3 verifier for Coinbase x402 v2 (PAYMENT-REQUIRED) live endpoints across all 4 origins."""
 from __future__ import annotations
 
 import base64
@@ -9,15 +9,20 @@ import urllib.error
 import urllib.request
 
 DEFAULT_ENDPOINTS = [
-    ("Deadfall Security ($0.05 prompt-injection scan)", "https://deadfallbench-portal.vercel.app/api/x402/screen-prompt"),
+    ("Ledger & Loom ($0.0101 URL-to-Markdown)", "https://ledger-and-loom.vercel.app/api/x402/agent-api-001-url-to-markdown"),
+    ("Ledger & Loom ($0.0103 Live Crypto Spot Oracle)", "https://ledger-and-loom.vercel.app/api/x402/agent-api-003-crypto-spot-oracle"),
+    ("Ledger & Loom ($0.0104 Base & ETH Gas Oracle)", "https://ledger-and-loom.vercel.app/api/x402/agent-api-004-base-eth-gas-oracle"),
+    ("Ledger & Loom ($0.0107 CSV Invoice Anomaly Scrubber)", "https://ledger-and-loom.vercel.app/api/x402/agent-api-007-csv-invoice-scrubber"),
+    ("Ledger & Loom ($0.0201 Prompt-Injection Guard)", "https://ledger-and-loom.vercel.app/api/x402/agent-api-008-prompt-injection-guard"),
+    ("Deadfall Security ($0.05 Strict-ZDR Firewall)", "https://deadfallbench-portal.vercel.app/api/x402/screen-prompt"),
     ("Ledger & Loom ($0.99 Agent Commerce Starter Kit)", "https://ledger-and-loom.vercel.app/api/x402/soft-009-agent-commerce-starter-kit"),
-    ("Hearth & Line Press ($6.99 Cozy Corner Bookshop PDF)", "https://hearthandlinepress.com/api/x402/book-009-cozy-corner-bookshop"),
-    ("Koma & Ink ($9.99 Blade of the Paper Lantern Vol. 1)", "https://komaandink.com/api/x402/comic-002-blade-of-the-paper-lantern"),
+    ("Koma & Ink ($2.99 1AM Lantern 4K Wallpaper Pack)", "https://komaandink.com/api/x402/comic-004-1am-lantern-wallpaper-pack"),
+    ("Hearth & Line Press ($6.99 Cozy Corner Bookshop)", "https://hearthandlinepress.com/api/x402/book-009-cozy-corner-bookshop"),
 ]
 
 
 def inspect_x402_v2(url: str) -> dict:
-    req = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": "x402-v2-verify/1.0"})
+    req = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": "x402-v2-verify/1.1"})
     try:
         with urllib.request.urlopen(req, timeout=15) as r:
             return {"url": url, "status": r.status, "error": "Expected HTTP 402"}
@@ -46,9 +51,7 @@ def main() -> int:
         res = inspect_x402_v2(url)
         valid = res.get("status") == 402 and res.get("x402Version") == 2 and res.get("header_present")
         ok = ok and valid
-        tag = "PASS" if valid else "FAIL"
-        print(f"[{tag}] {label}")
-        print("      ", json.dumps(res))
+        print(f"[{'PASS' if valid else 'FAIL'}] {label} -> {res.get('amount_micro_usdc')} uUSDC")
     return 0 if ok else 1
 
 

@@ -1,63 +1,44 @@
-# Ledger & Loom — x402 v2 Agent Commerce SDK & 95 Live Mainnet Endpoints (Base USDC + MCP)
+# Ledger & Loom — x402 v2 Agent Micro-APIs ($0.01+) & 116 Live Mainnet Endpoints (Base USDC + MCP)
 
-[![x402scan](https://img.shields.io/badge/x402scan-95%20Live%20v2%20Endpoints-10b981)](https://www.x402scan.com/server/ledger-and-loom.vercel.app)
+[![x402scan](https://img.shields.io/badge/x402scan-116%20Live%20v2%20Endpoints-10b981)](https://www.x402scan.com/server/ledger-and-loom.vercel.app)
 [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-Active-2563eb)](https://registry.modelcontextprotocol.io/v0.1/servers?search=hearthandlinepress)
 [![OpenAPI 3.1](https://img.shields.io/badge/OpenAPI-3.1-112A24)](https://ledger-and-loom.vercel.app/openapi.json)
-[![USDC Rails](https://img.shields.io/badge/USDC-Base%20%7C%20Arbitrum%20%7C%20Ethereum-10b981)](https://ledger-and-loom.vercel.app/agent-api/)
+[![USDC Rails](https://img.shields.io/badge/USDC-Base%20%7C%20Arbitrum%20%7C%20Ethereum-10b981)](https://ledger-and-loom.vercel.app/agent-apis/)
 
-Zero-dependency Python clients and live **Coinbase x402 v2 (`PAYMENT-REQUIRED` / `PAYMENT-SIGNATURE`)** endpoint verifiers across **95 live mainnet endpoints** (`0` x402scan warnings) and **3 Glama Grade A Remote MCP Servers**:
+Zero-dependency Python clients and live **Coinbase x402 v2 (`PAYMENT-REQUIRED` / `PAYMENT-SIGNATURE`)** pay-per-call micro-APIs and digital/physical commerce across **116 live Base mainnet endpoints** and **4 Remote MCP Servers** (starting at **$0.01 USDC per call**, zero API keys, zero subscriptions).
 
-| Origin | Live x402 v2 Endpoints | Price Range | Discovery / MCP |
+## 1. 12 Pay-Per-Call Agent Micro-APIs ($0.01–$0.02 Base USDC · Zero API Keys)
+
+Browse all 12 live routes + interactive sample previews at **[ledger-and-loom.vercel.app/agent-apis/](https://ledger-and-loom.vercel.app/agent-apis/)**:
+
+| Endpoint | Price (Base USDC) | Category | Free Sample Route |
 | --- | --- | --- | --- |
-| **Deadfall Security** (Active-Defense Prompt-Injection Firewall) | `6` endpoints | **`$0.05` – `$25.00`** | `https://deadfallbench-portal.vercel.app/.well-known/x402` |
-| **Ledger & Loom Superstore** (57 SKUs: US/CA Dropship + Offline Software + Financial OS) | `57` endpoints | **`$0.99` – `$349.00`** | `https://ledger-and-loom.vercel.app/api/mcp` |
-| **Hearth & Line Press** (21 Printable 300 DPI Coloring Books & Planners) | `21` endpoints | **`$6.99` – `$49.99`** | `https://hearthandlinepress.com/api/mcp` |
-| **Koma & Ink Manga** (11 Original Indie Manga & Creator Kits) | `11` endpoints | **`$7.99` – `$44.99`** | `https://komaandink.com/api/mcp` |
+| `/api/x402/agent-api-001-url-to-markdown` | `$0.0101` | `data.web` — SSRF-safe URL -> clean LLM Markdown + OG/JSON-LD | [`/api/agent-sample/agent-api-001-url-to-markdown`](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-001-url-to-markdown) |
+| `/api/x402/agent-api-002-domain-dns-email-intel` | `$0.0102` | `data.domains` — Live Cloudflare DoH A/MX/TXT/SPF/DMARC + auth score | [`/api/agent-sample/agent-api-002-domain-dns-email-intel`](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-002-domain-dns-email-intel) |
+| `/api/x402/agent-api-003-crypto-spot-oracle` | `$0.0103` | `data.crypto` — Live BTC/ETH/SOL/USDC/LINK/ARB/OP spot prices | [`/api/agent-sample/agent-api-003-crypto-spot-oracle`](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-003-crypto-spot-oracle) |
+| `/api/x402/agent-api-004-base-eth-gas-oracle` | `$0.0104` | `data.crypto` — Live Base & Ethereum EIP-1559 gas oracle (gwei) | [`/api/agent-sample/agent-api-004-base-eth-gas-oracle`](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-004-base-eth-gas-oracle) |
+| `/api/x402/agent-api-005-stablecoin-peg-monitor` | `$0.0105` | `data.crypto` — Live USDC/USDT/DAI/EURC peg bps health monitor | [`/api/agent-sample/agent-api-005-stablecoin-peg-monitor`](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-005-stablecoin-peg-monitor) |
+| `/api/x402/agent-api-006-live-fx-rates` | `$0.0106` | `data.fx` — Live ECB FX rates & conversion (9 currencies) | [`/api/agent-sample/agent-api-006-live-fx-rates`](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-006-live-fx-rates) |
+| `/api/x402/agent-api-007-csv-invoice-scrubber` | `$0.0107` | `compute.tools` — RFC-4180 CSV duplicate-invoice catcher (exact cents) | [`/api/agent-sample/agent-api-007-csv-invoice-scrubber`](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-007-csv-invoice-scrubber) |
+| `/api/x402/agent-api-008-prompt-injection-guard` | `$0.0201` | `data.security` — Deterministic injection & stealth-Unicode firewall | [`/api/agent-sample/agent-api-008-prompt-injection-guard`](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-008-prompt-injection-guard) |
+| `/api/x402/agent-api-009-url-security-headers` | `$0.0108` | `tools.verification` — SSRF-safe HSTS/CSP/TLS header grader (A–F) | [`/api/agent-sample/agent-api-009-url-security-headers`](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-009-url-security-headers) |
+| `/api/x402/agent-api-010-base-wallet-usdc-balance` | `$0.0109` | `data.onchain` — Live Base RPC ETH, USDC balanceOf & nonce | [`/api/agent-sample/agent-api-010-base-wallet-usdc-balance`](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-010-base-wallet-usdc-balance) |
+| `/api/x402/agent-api-011-sec-edgar-company-lookup` | `$0.0202` | `data.finance` — Live SEC EDGAR CIK, SIC & recent 10-K/10-Q/8-K | [`/api/agent-sample/agent-api-011-sec-edgar-company-lookup`](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-011-sec-edgar-company-lookup) |
+| `/api/x402/agent-api-012-saas-unit-economics` | `$0.0110` | `Finance` — Exact Burn Multiple, LTV:CAC, Break-Even ROAS & Dim-Weight | [`/api/agent-sample/agent-api-012-saas-unit-economics`](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-012-saas-unit-economics) |
 
-## 1. Verify Live x402 v2 Headers in 3 Seconds (Zero Wallet Needed)
+## 2. Portfolio Origins (116 Live x402 v2 Endpoints)
+
+| Origin | Live x402 v2 Endpoints | Price Range | Remote MCP |
+| --- | --- | --- | --- |
+| **Ledger & Loom Superstore** (12 Agent APIs + 14 Offline Software + 36 US/CA Dropship + 13 Finance/Vaults) | `75` endpoints | **`$0.0101` – `$349.00`** | `https://ledger-and-loom.vercel.app/api/mcp` |
+| **Deadfall Security** (Strict-ZDR Active-Defense Cyber AI) | `6` endpoints | **`$0.05` – `$25.00`** | `https://deadfallbench-portal.vercel.app/api/mcp` |
+| **Hearth & Line Press** (21 Printable 300 DPI Coloring Books & Planners) | `21` endpoints | **`$6.99` – `$49.99`** | `https://hearthandlinepress.com/api/mcp` |
+| **Koma & Ink Manga** (14 Indie Manga Volumes, 4K Wallpaper & Screentone Packs) | `14` endpoints | **`$2.99` – `$44.99`** | `https://komaandink.com/api/mcp` |
+
+## 3. Verify Live x402 v2 Endpoints in 3 Seconds
 
 ```bash
 python3 x402_v2_verify.py
-```
-
-Or curl the lowest-cost live Base mainnet endpoints directly:
-
-```bash
-# $0.05 Deadfall Security prompt-injection scan
-curl -sS -i https://deadfallbench-portal.vercel.app/api/x402/screen-prompt
-
-# $0.99 Agent Commerce Starter Kit (Python MCP + Node x402 decoder + 89-SKU catalog)
-curl -sS -i https://ledger-and-loom.vercel.app/api/x402/soft-009-agent-commerce-starter-kit
-```
-
-- **x402 v2 Settlement:** Gasless EIP-3009 `PAYMENT-SIGNATURE` via `https://facilitator.payai.network` on Base mainnet (`eip155:8453`), plus direct on-chain USDC & Stripe Checkout.
-- **Try the $0.99 Starter Kit (Stripe or Base USDC):** https://ledger-and-loom.vercel.app/software/soft-009-agent-commerce-starter-kit/
-
-## 2. Live 100% Offline Browser CSV Anomaly Scrubber (0 Bytes Uploaded)
-
-Need to catch hidden duplicate invoice rows in CSV exports without uploading sensitive client spreadsheets to the cloud?
-- **Try the free offline browser scrubber right now:** https://ledger-and-loom.vercel.app/software/soft-005-csv-excel-cleaner-studio/#csv-live-demo
-- **Full desktop CLI + local SQLite SQL console (`DataScrub Pro`, $34 one-time):** https://ledger-and-loom.vercel.app/software/soft-005-csv-excel-cleaner-studio/
-
-## 3. Connect Any Remote MCP Client (`mcp.json`)
-
-```json
-{
-  "mcpServers": {
-    "ledger-and-loom": {
-      "type": "http",
-      "url": "https://ledger-and-loom.vercel.app/api/mcp/"
-    }
-  }
-}
-```
-
-Available MCP tools: `search_catalog`, `get_agent_quote`, `get_x402_payment_terms`, `verify_usdc_settlement`, and `list_portfolio_stores`.
-
-## 4. Python Catalog & Quote Quickstart
-
-```bash
-python3 client.py "sunset"
 ```
 
 ## License
