@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Zero-dependency Python 3 verifier for Coinbase x402 v2 (PAYMENT-REQUIRED) live endpoints across all 4 origins."""
+"""Zero-dependency Python 3 verifier for Coinbase x402 v2 (PAYMENT-REQUIRED) live endpoints across all 5 origins."""
 from __future__ import annotations
 
 import base64
@@ -14,6 +14,9 @@ DEFAULT_ENDPOINTS = [
     ("Ledger & Loom ($0.0104 Base & ETH Gas Oracle)", "https://ledger-and-loom.vercel.app/api/x402/agent-api-004-base-eth-gas-oracle"),
     ("Ledger & Loom ($0.0107 CSV Invoice Anomaly Scrubber)", "https://ledger-and-loom.vercel.app/api/x402/agent-api-007-csv-invoice-scrubber"),
     ("Ledger & Loom ($0.0201 Prompt-Injection Guard)", "https://ledger-and-loom.vercel.app/api/x402/agent-api-008-prompt-injection-guard"),
+    ("Bramble & Bark ($0.0101 Pet Toxic Food & Plant Checker)", "https://bramble-and-bark-co.vercel.app/api/x402/pet-api-001-toxic-food-plant-checker"),
+    ("Bramble & Bark ($0.0102 Daily Calorie & Portion Calculator)", "https://bramble-and-bark-co.vercel.app/api/x402/pet-api-002-daily-calorie-portion-calc"),
+    ("Bramble & Bark ($0.0103 Breed Care & Airline Travel Profile)", "https://bramble-and-bark-co.vercel.app/api/x402/pet-api-003-breed-care-travel-profile"),
     ("Deadfall Security ($0.05 Strict-ZDR Firewall)", "https://deadfallbench-portal.vercel.app/api/x402/screen-prompt"),
     ("Ledger & Loom ($0.99 Agent Commerce Starter Kit)", "https://ledger-and-loom.vercel.app/api/x402/soft-009-agent-commerce-starter-kit"),
     ("Koma & Ink ($2.99 1AM Lantern 4K Wallpaper Pack)", "https://komaandink.com/api/x402/comic-004-1am-lantern-wallpaper-pack"),
