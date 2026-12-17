@@ -20,6 +20,7 @@ DEFAULT_ENDPOINTS = [
     ("Deadfall Security ($0.05 Strict-ZDR Firewall)", "https://deadfallbench-portal.vercel.app/api/x402/screen-prompt"),
     ("Ledger & Loom ($0.99 Agent Commerce Starter Kit)", "https://ledger-and-loom.vercel.app/api/x402/soft-009-agent-commerce-starter-kit"),
     ("Koma & Ink ($2.99 1AM Lantern 4K Wallpaper Pack)", "https://komaandink.com/api/x402/comic-004-1am-lantern-wallpaper-pack"),
+    ("Hearth & Line Press ($2.99 Window Glow Coloring Mini-Pack)", "https://hearthandlinepress.com/api/x402/book-010-window-glow-mini-sampler"),
     ("Hearth & Line Press ($6.99 Cozy Corner Bookshop)", "https://hearthandlinepress.com/api/x402/book-009-cozy-corner-bookshop"),
 ]
 
