@@ -1,48 +1,51 @@
-# Ledger & Loom + Bramble & Bark — x402 v2 Agent Micro-APIs ($0.01+) & 149 Live Mainnet Endpoints (Base USDC + MCP)
+# Ledger & Loom Portfolio — `89` Live `$0.01–$0.05` x402 v2 Micro-APIs & `323` Mainnet Endpoints (Base USDC + 6 Remote MCP Servers)
 
-[![x402scan](https://img.shields.io/badge/x402scan-149%20Live%20v2%20Endpoints-10b981)](https://www.x402scan.com/server/8f21c0d3-18da-4b03-812b-4a0ca14aad8d)
-[![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-4%2F4%20Stores%20Active-2563eb)](https://registry.modelcontextprotocol.io/v0.1/servers?search=hearthandlinepress)
+[![x402scan](https://img.shields.io/badge/x402scan-323%20Live%20v2%20Endpoints-10b981)](https://www.x402scan.com/server/8f21c0d3-18da-4b03-812b-4a0ca14aad8d)
+[![Live Micro-APIs](https://img.shields.io/badge/Live%20Micro--APIs-89%20(%240.01--%240.05)-112A24)](https://ledger-and-loom.vercel.app/.well-known/agent-catalog.json)
 [![OpenAPI 3.1](https://img.shields.io/badge/OpenAPI-3.1-112A24)](https://ledger-and-loom.vercel.app/openapi.json)
-[![USDC Rails](https://img.shields.io/badge/USDC-Base%20%7C%20Arbitrum%20%7C%20Ethereum-10b981)](https://ledger-and-loom.vercel.app/agent-apis/)
+[![USDC Rails](https://img.shields.io/badge/USDC-Base%20eip155%3A8453-10b981)](https://ledger-and-loom.vercel.app/agent-apis/)
 
-Zero-dependency Python clients and live **Coinbase x402 v2 (`PAYMENT-REQUIRED` / `PAYMENT-SIGNATURE`)** pay-per-call micro-APIs and digital/physical commerce across **149 live Base mainnet endpoints on `x402scan.com`** and **5 Remote MCP Servers** (starting at **$0.01 USDC per call**, zero API keys, zero subscriptions).
+Live **Coinbase x402 v2 (`PAYMENT-REQUIRED` / `PAYMENT-SIGNATURE`)** pay-per-call micro-APIs, single-fetch `/.well-known/agent-catalog.json` catalogs, and **6 Remote MCP Servers** across **323 live Base mainnet USDC endpoints** (`89` live `$0.01–$0.05` micro-APIs — zero API keys, zero subscriptions, `100/100` Grade `A` Bazaar compliance, `< 2.2 KB` compact headers).
 
-## 1. 15 Pay-Per-Call Agent Micro-APIs ($0.01–$0.02 Base USDC · Zero API Keys)
+> **Instant Developer Starter Kit (`$0.99` ZIP — Python MCP client + Node x402 decoder + 100-SKU JSON/CSV dataset):** [ledger-and-loom.vercel.app/agent-api/](https://ledger-and-loom.vercel.app/agent-api/)
+> **Runnable `< 20`-Line Node & Python Auto-Upgrade Gist:** [gist.github.com/alexcarney460-hue/c3ef66afdacdee3187b4326cb5120efb](https://gist.github.com/alexcarney460-hue/c3ef66afdacdee3187b4326cb5120efb)
 
-Browse Ledger & Loom's 12 live routes at **[ledger-and-loom.vercel.app/agent-apis/](https://ledger-and-loom.vercel.app/agent-apis/)** and Bramble & Bark's 3 Veterinary/Pet Care routes at **[bramble-and-bark-co.vercel.app/pet-apis/](https://bramble-and-bark-co.vercel.app/pet-apis/)**:
+## 1. Highest-Demand Live Security, TLS, DNS & Supply-Chain Micro-APIs (`$0.01–$0.05` Base USDC)
 
-| Origin | Endpoint | Price (Base USDC) | Category | Free Sample Route |
-| --- | --- | --- | --- | --- |
-| Ledger & Loom | `/api/x402/agent-api-001-url-to-markdown` | `$0.0101` | `data.web` — SSRF-safe URL -> clean LLM Markdown + OG/JSON-LD | [`/api/agent-sample/agent-api-001-url-to-markdown`](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-001-url-to-markdown) |
-| Ledger & Loom | `/api/x402/agent-api-002-domain-dns-email-intel` | `$0.0102` | `data.domains` — Live Cloudflare DoH A/MX/TXT/SPF/DMARC + auth score | [`/api/agent-sample/agent-api-002-domain-dns-email-intel`](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-002-domain-dns-email-intel) |
-| Ledger & Loom | `/api/x402/agent-api-003-crypto-spot-oracle` | `$0.0103` | `data.crypto` — Live BTC/ETH/SOL/USDC/LINK/ARB/OP spot prices | [`/api/agent-sample/agent-api-003-crypto-spot-oracle`](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-003-crypto-spot-oracle) |
-| Ledger & Loom | `/api/x402/agent-api-004-base-eth-gas-oracle` | `$0.0104` | `data.crypto` — Live Base & Ethereum EIP-1559 gas oracle (gwei) | [`/api/agent-sample/agent-api-004-base-eth-gas-oracle`](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-004-base-eth-gas-oracle) |
-| Ledger & Loom | `/api/x402/agent-api-005-stablecoin-peg-monitor` | `$0.0105` | `data.crypto` — Live USDC/USDT/DAI/EURC peg bps health monitor | [`/api/agent-sample/agent-api-005-stablecoin-peg-monitor`](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-005-stablecoin-peg-monitor) |
-| Ledger & Loom | `/api/x402/agent-api-006-live-fx-rates` | `$0.0106` | `data.fx` — Live ECB FX rates & conversion (9 currencies) | [`/api/agent-sample/agent-api-006-live-fx-rates`](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-006-live-fx-rates) |
-| Ledger & Loom | `/api/x402/agent-api-007-csv-invoice-scrubber` | `$0.0107` | `compute.tools` — RFC-4180 CSV duplicate-invoice catcher (exact cents) | [`/api/agent-sample/agent-api-007-csv-invoice-scrubber`](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-007-csv-invoice-scrubber) |
-| Ledger & Loom | `/api/x402/agent-api-008-prompt-injection-guard` | `$0.0201` | `data.security` — Deterministic injection & stealth-Unicode firewall | [`/api/agent-sample/agent-api-008-prompt-injection-guard`](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-008-prompt-injection-guard) |
-| Ledger & Loom | `/api/x402/agent-api-009-url-security-headers` | `$0.0108` | `tools.verification` — SSRF-safe HSTS/CSP/TLS header grader (A–F) | [`/api/agent-sample/agent-api-009-url-security-headers`](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-009-url-security-headers) |
-| Ledger & Loom | `/api/x402/agent-api-010-base-wallet-usdc-balance` | `$0.0109` | `data.onchain` — Live Base RPC ETH, USDC balanceOf & nonce | [`/api/agent-sample/agent-api-010-base-wallet-usdc-balance`](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-010-base-wallet-usdc-balance) |
-| Ledger & Loom | `/api/x402/agent-api-011-sec-edgar-company-lookup` | `$0.0202` | `data.finance` — Live SEC EDGAR CIK, SIC & recent 10-K/10-Q/8-K | [`/api/agent-sample/agent-api-011-sec-edgar-company-lookup`](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-011-sec-edgar-company-lookup) |
-| Ledger & Loom | `/api/x402/agent-api-012-saas-unit-economics` | `$0.0110` | `Finance` — Exact Burn Multiple, LTV:CAC, Break-Even ROAS & Dim-Weight | [`/api/agent-sample/agent-api-012-saas-unit-economics`](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-012-saas-unit-economics) |
-| Bramble & Bark | `/api/x402/pet-api-001-toxic-food-plant-checker` | `$0.0101` | `data.health` — 201-entry Dog & Cat Toxic Food/Plant/OTC Med Checker | [`/api/agent-sample/pet-api-001-toxic-food-plant-checker`](https://bramble-and-bark-co.vercel.app/api/agent-sample/pet-api-001-toxic-food-plant-checker) |
-| Bramble & Bark | `/api/x402/pet-api-002-daily-calorie-portion-calc` | `$0.0102` | `compute.tools` — Exact Veterinary RER/MER Calorie & Cup/Gram Calculator | [`/api/agent-sample/pet-api-002-daily-calorie-portion-calc`](https://bramble-and-bark-co.vercel.app/api/agent-sample/pet-api-002-daily-calorie-portion-calc) |
-| Bramble & Bark | `/api/x402/pet-api-003-breed-care-travel-profile` | `$0.0103` | `data.lifestyle` — 55-Breed Care, Coat, Exercise & Airline Carrier Fit API | [`/api/agent-sample/pet-api-003-breed-care-travel-profile`](https://bramble-and-bark-co.vercel.app/api/agent-sample/pet-api-003-breed-care-travel-profile) |
+All **37 Ledger & Loom micro-APIs** are listed in one JSON fetch at `https://ledger-and-loom.vercel.app/.well-known/agent-catalog.json` and support free `/api/agent-sample/<sku>` previews returning a structured `paid_upgrade` contract:
 
-## 2. Portfolio Origins (149 Live `x402scan.com` Endpoints Across 5 Origins)
-
-| Origin | Live `x402scan` Endpoints | Price Range | Remote MCP |
+| SKU | Price (Base USDC) | Live Capability | Free Sample (`paid_upgrade`) |
 | --- | --- | --- | --- |
-| **Ledger & Loom Superstore** (12 Agent APIs + 14 Offline Software + 36 US/CA Dropship + 13 Finance/Vaults) | [`75` endpoints](https://www.x402scan.com/server/8f21c0d3-18da-4b03-812b-4a0ca14aad8d) | **`$0.0101` – `$349.00`** | `https://ledger-and-loom.vercel.app/api/mcp` |
-| **Bramble & Bark Co.** (Luxury Pet Superstore: 16 US/CA Pet Essentials + 5 Care Guides + 3 Pet Agent APIs) | [`24` endpoints](https://www.x402scan.com/server/9099a5c0-130e-4b87-86c8-452a357aff1e) | **`$0.0101` – `$139.00`** | `https://bramble-and-bark-co.vercel.app/api/mcp` |
-| **Hearth & Line Press** (24 Printable 300 DPI Coloring Books, `$2.99–$4.99` Glow Mini-Packs & 2027 Planners) | [`24` endpoints](https://www.x402scan.com/server/2cb75eb9-926c-4e72-9bb2-a58c6c807910) | **`$2.99` – `$49.99`** | `https://hearthandlinepress.com/api/mcp` |
-| **Koma & Ink Manga** (14 Indie Manga Volumes, 4K Wallpaper & Screentone Packs) | [`14` endpoints](https://www.x402scan.com/server/9a2c9fa8-4b63-405d-ae2c-2f5127f41fd0) | **`$2.99` – `$44.99`** | `https://komaandink.com/api/mcp` |
-| **Deadfall Security** (Strict-ZDR Active-Defense Cyber AI) | [`12` endpoints](https://www.x402scan.com/server/b6dbc3d1-a39b-42d9-93c2-ab9c481af645) | **`$0.05` – `$25.00`** | `https://deadfallbench-portal.vercel.app/api/mcp` |
+| `agent-api-009-url-security-headers` | `$0.0108` | Live HSTS/CSP/TLS security header grader (A–F) *(verified settled external USDC buyers)* | [Try Free](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-009-url-security-headers?url=https://example.com) |
+| `agent-api-034-live-tls-cert-expiry-hsts-audit` | `$0.0134` | Live HTTPS HSTS preload + `crt.sh` CT cert expiry/SAN monitor | [Try Free](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-034-live-tls-cert-expiry-hsts-audit?url=https://example.com) |
+| `agent-api-035-live-dmarc-spf-bimi-deliverability-audit` | `$0.0158` | Live Cloudflare DoH SPF, DMARC, BIMI & MX anti-spoofing audit | [Try Free](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-035-live-dmarc-spf-bimi-deliverability-audit?domain=cloudflare.com) |
+| `agent-api-036-live-cors-preflight-security-audit` | `$0.0136` | Live CORS preflight Origin-reflection & wildcard+credentials audit | [Try Free](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-036-live-cors-preflight-security-audit?url=https://example.com) |
+| `agent-api-037-live-subresource-integrity-script-audit` | `$0.0137` | Live third-party `<script>` / SRI (`integrity=`) & mixed-content audit | [Try Free](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-037-live-subresource-integrity-script-audit?url=https://example.com) |
+| `agent-api-027-csp-policy-deep-audit` | `$0.0127` | Live CSP directive & XSS bypass auditor | [Try Free](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-027-csp-policy-deep-audit?url=https://example.com) |
+| `agent-api-022-npm-package-supplychain-audit` | `$0.0122` | Live npm registry supply-chain trust & maintainer audit | [Try Free](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-022-npm-package-supplychain-audit?package=zod) |
+| `agent-api-023-pypi-package-supplychain-audit` | `$0.0123` | Live PyPI package release freshness & license risk audit | [Try Free](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-023-pypi-package-supplychain-audit?package=httpx) |
+| `agent-api-032-batch-domain-dns-email-posture` | `$0.0329` | Batch 5-domain concurrent DNS/SPF/DMARC/CAA posture audit | [Try Free](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-032-batch-domain-dns-email-posture?domains=cloudflare.com,github.com) |
+| `agent-api-033-full-url-web-trust-scorecard` | `$0.0449` | Full URL web-trust scorecard (headers + CSP + redirects + robots/llms) | [Try Free](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-033-full-url-web-trust-scorecard?url=https://example.com) |
 
-## 3. Verify Live x402 v2 Endpoints in 3 Seconds
+## 2. All 6 Live Origins (`323` `x402scan.com` Endpoints · `89` Live `$0.01–$0.05` Micro-APIs)
 
-```bash
-python3 x402_v2_verify.py
+| Origin | Paid x402 Routes | Live Micro-APIs | 1-Fetch Catalog | Remote MCP |
+| --- | --- | --- | --- | --- |
+| **Ledger & Loom** (Web Security, DNS/TLS/CORS/SRI, Supply Chain, Finance & Offline Tools) | **`100`** | **`37`** | `https://ledger-and-loom.vercel.app/.well-known/agent-catalog.json` | `https://ledger-and-loom.vercel.app/api/mcp` |
+| **Axiom Agent Academy** (x402/MCP/A2A/Robots Auditors, 38 Audited Skills & 4 AI Tracks) | **`131`** | **`31`** | `https://axiom-agent-academy.vercel.app/.well-known/agent-catalog.json` | `https://axiom-agent-academy.vercel.app/api/mcp` |
+| **Bramble & Bark Co.** (openFDA Pet Recalls, Vet Toxicology, AAFCO Nutrition & Pet Gear) | **`30`** | **`9`** | `https://bramble-and-bark-co.vercel.app/.well-known/agent-catalog.json` | `https://bramble-and-bark-co.vercel.app/api/mcp` |
+| **Hearth & Line Press** (ISBN/OpenLibrary, Publishing SEO, KDP Specs & Printable Books) | **`30`** | **`6`** | `https://hearthandlinepress.com/.well-known/agent-catalog.json` | `https://hearthandlinepress.com/api/mcp` |
+| **Koma & Ink Manga** (Binary Image Header/CDN/OG/Palette Auditors & Indie Manga) | **`20`** | **`6`** | `https://komaandink.com/.well-known/agent-catalog.json` | `https://komaandink.com/api/mcp` |
+| **Deadfall Security** (Strict-ZDR Prompt-Injection Firewall & Active-Defense Cyber AI) | **`12`** | — | `https://deadfallbench-portal.vercel.app/.well-known/x402` | `https://deadfallbench-portal.vercel.app/api/mcp` |
+
+## 3. Auto-Upgrade Flow (`< 15` Lines, Zero Dependencies)
+
+```js
+const sample = await fetch("https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-009-url-security-headers?url=https://example.com").then(r => r.json());
+const paidUrl = `${sample.paid_upgrade.endpoint}?url=https://example.com`;
+const quote = await fetch(paidUrl); // HTTP 402 + compact <2.2KB PAYMENT-REQUIRED header
+const accept = JSON.parse(atob(quote.headers.get("payment-required"))).accepts[0];
+// Sign Base mainnet USDC (eip155:8453) EIP-3009 authorization for accept.amount -> retry with PAYMENT-SIGNATURE header
 ```
 
 ## License
