@@ -80,3 +80,4 @@ MIT
 - **Pine Wire Daily AI Brief (Episodes + RSS):** https://pine-wire-ai.vercel.app/
 - **Axiom Agent Systems Dispatch:** https://axiom-agent-academy.vercel.app/newsletter/
 - **Ledger & Loom Zero-Subscription Brief:** https://ledger-and-loom.vercel.app/newsletter/
+- **Axiom Remote MCP:** `v1.22.0` (`https://axiom-agent-academy.vercel.app/api/mcp`)
