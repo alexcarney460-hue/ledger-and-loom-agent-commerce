@@ -1,7 +1,7 @@
 # Ledger & Loom Portfolio — `214` Live `$0.005–$0.05` x402 v2 Micro-APIs & `442` Mainnet Endpoints (`436` Owned + `6` Security · `6` Remote MCP Servers)
 
 [![x402scan](https://img.shields.io/badge/x402scan-442%20Live%20v2%20Endpoints-10b981)](https://www.x402scan.com/server/8f21c0d3-18da-4b03-812b-4a0ca14aad8d)
-[![Live Micro-APIs](https://img.shields.io/badge/Live%20Micro--APIs-182%20(%240.005--%240.05)-112A24)](https://ledger-and-loom.vercel.app/.well-known/agent-catalog.json)
+[![Live Micro-APIs](https://img.shields.io/badge/Live%20Micro--APIs-214%20(%240.005--%240.05)-112A24)](https://ledger-and-loom.vercel.app/.well-known/agent-catalog.json)
 [![OpenAPI 3.1](https://img.shields.io/badge/OpenAPI-3.1-112A24)](https://ledger-and-loom.vercel.app/openapi.json)
 [![USDC Rails](https://img.shields.io/badge/USDC-Base%20eip155%3A8453-10b981)](https://ledger-and-loom.vercel.app/agent-apis/)
 
