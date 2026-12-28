@@ -7,12 +7,12 @@
 
 Live **Coinbase x402 v2 (`PAYMENT-REQUIRED` / `PAYMENT-SIGNATURE`)** pay-per-call micro-APIs across **Crypto/DEX/OHLCV/DeFi**, **Global Weather & NWS Severe Alerts**, **Zero-Key Multi-Source Search (HN/arXiv/Wiki/GitHub)**, **Web Security/CSP/OIDC/GraphQL**, and **6 Remote MCP Servers** (all 5 owned stores `100/100` Grade `A` across 13 live auditors + full SEP-1649 `7/3/3` static MCP Server Cards + `8/8` hardened security headers) across **416 live Base mainnet USDC endpoints** (`182` live `$0.005–$0.05` micro-APIs — zero API keys, zero subscriptions, `< 2.2 KB` compact headers).
 
-> **Interactive Live API Playground + `$0.99` Developer Starter Kit (Instant ZIP — Python MCP client + Node x402 decoder + 122-SKU JSON/CSV dataset):** [ledger-and-loom.vercel.app/agent-api/#live-playground](https://ledger-and-loom.vercel.app/agent-api/#live-playground)
+> **Interactive Live API Playground + `$0.99` Developer Starter Kit (Instant ZIP — Python MCP client + Node x402 decoder + 126-SKU JSON/CSV dataset):** [ledger-and-loom.vercel.app/agent-api/#live-playground](https://ledger-and-loom.vercel.app/agent-api/#live-playground)
 > **Runnable `< 20`-Line Node & Python Auto-Upgrade Gist:** [gist.github.com/alexcarney460-hue/c3ef66afdacdee3187b4326cb5120efb](https://gist.github.com/alexcarney460-hue/c3ef66afdacdee3187b4326cb5120efb)
 
 ## 1. Highest-Demand Live Crypto/Orderbook/DeFi-Yield, Weather, Search & Security Micro-APIs (`$0.005–$0.05` Base USDC)
 
-All **59 Ledger & Loom micro-APIs** are listed in one JSON fetch at `https://ledger-and-loom.vercel.app/.well-known/agent-catalog.json` and support free `/api/agent-sample/<sku>` previews returning a structured `paid_upgrade` contract:
+All **63 Ledger & Loom micro-APIs** are listed in one JSON fetch at `https://ledger-and-loom.vercel.app/.well-known/agent-catalog.json` and support free `/api/agent-sample/<sku>` previews returning a structured `paid_upgrade` contract:
 
 | SKU | Price (Base USDC) | Live Capability | Free Sample (`paid_upgrade`) |
 | --- | --- | --- | --- |
@@ -40,7 +40,7 @@ All **59 Ledger & Loom micro-APIs** are listed in one JSON fetch at `https://led
 | `agent-api-047-live-graphql-rest-api-fingerprint-audit` | `$0.0147` | Live SSRF-safe GraphQL introspection, server-banner leak, CORS & REST API hygiene auditor | [Try Free](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-047-live-graphql-rest-api-fingerprint-audit?url=https://ledger-and-loom.vercel.app/api/catalog) |
 | `agent-api-048-live-csp-permissions-policy-audit` | `$0.0148` | Live SSRF-safe CSP directive AST, Permissions-Policy & browser isolation (COOP/CORP/HSTS) auditor | [Try Free](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-048-live-csp-permissions-policy-audit?url=https://ledger-and-loom.vercel.app/) |
 | `agent-api-027-csp-policy-deep-audit` | `$0.0127` | Live CSP directive & XSS bypass auditor | [Try Free](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-027-csp-policy-deep-audit?url=https://example.com) |
-| `agent-api-022-npm-package-supplychain-audit` | `$0.0122` | Live npm registry supply-chain trust & maintainer audit | [Try Free](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-022-npm-package-supplychain-audit?package=zod) |
+| `agent-api-022-npm-package-supplychain-audit` | `$0.0126` | Live npm registry supply-chain trust & maintainer audit | [Try Free](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-022-npm-package-supplychain-audit?package=zod) |
 | `agent-api-023-pypi-package-supplychain-audit` | `$0.0123` | Live PyPI package release freshness & license risk audit | [Try Free](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-023-pypi-package-supplychain-audit?package=httpx) |
 | `agent-api-032-batch-domain-dns-email-posture` | `$0.0329` | Batch 5-domain concurrent DNS/SPF/DMARC/CAA posture audit | [Try Free](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-032-batch-domain-dns-email-posture?domains=cloudflare.com,github.com) |
 | `agent-api-033-full-url-web-trust-scorecard` | `$0.0449` | Full URL web-trust scorecard (headers + CSP + redirects + robots/llms) | [Try Free](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-033-full-url-web-trust-scorecard?url=https://example.com) |
@@ -89,4 +89,10 @@ MIT
 | `agent-api-056-live-fx-treasury-cross-rate-oracle` | `$0.0081` | Live ECB/Frankfurter FX cross-rates with failover, inverse rates & invoice line math | [Sample](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-056-live-fx-treasury-cross-rate-oracle?base=USD&to=EUR,GBP,JPY&amount=1000) |
 | `agent-api-057-live-perp-funding-rate-basis-scanner` | `$0.0082` | Live Hyperliquid & Kraken Futures perp funding rates, annualized carry APY & basis bps | [Sample](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-057-live-perp-funding-rate-basis-scanner?symbol=TOP) |
 | `agent-api-058-live-sec-edgar-filings-radar` | `$0.0083` | Live SEC EDGAR company lookup, CIK/SIC & recent 10-K/10-Q/8-K/Form 4 archive URLs | [Sample](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-058-live-sec-edgar-filings-radar?ticker=AAPL&limit=5) |
-| `agent-api-059-live-us-treasury-rates-macro-pulse` | `$0.0084` | Live US Treasury Bills/Notes/Bonds/TIPS/FRN rates, curve spread bps & macro regime | [Sample](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-059-live-us-treasury-rates-macro-pulse?security_type=ALL) |
+| `agent-api-063-live-us-treasury-rates-macro-pulse` | `$0.0084` | Live US Treasury Bills/Notes/Bonds/TIPS/FRN rates, curve spread bps & macro regime | [Sample](https://ledger-and-loom.vercel.app/api/agent-sample/agent-api-063-live-us-treasury-rates-macro-pulse?security_type=ALL) |
+
+### Wave 79 New Sub-Penny Web-Security & Trust APIs (`126` SKUs / `63` Micro-APIs / MCP `v1.13.0`)
+- `agent-api-060-live-tls-hsts-preload-security-audit` (`$0.0051`)
+- `agent-api-061-live-cookie-session-security-flags-audit` (`$0.0060`)
+- `agent-api-062-live-spf-dmarc-bimi-email-trust-audit` (`$0.0065`)
+- `agent-api-063-live-http-cache-cdn-waf-fingerprint-audit` (`$0.0075`)
