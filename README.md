@@ -1,6 +1,6 @@
-# Ledger & Loom Portfolio — `182` Live `$0.005–$0.05` x402 v2 Micro-APIs & `416` Mainnet Endpoints (Crypto/DEX/DeFi, Weather, Search, Research & Security + 6 Remote MCP Servers)
+# Ledger & Loom Portfolio — `214` Live `$0.005–$0.05` x402 v2 Micro-APIs & `442` Mainnet Endpoints (`436` Owned + `6` Security · `6` Remote MCP Servers)
 
-[![x402scan](https://img.shields.io/badge/x402scan-416%20Live%20v2%20Endpoints-10b981)](https://www.x402scan.com/server/8f21c0d3-18da-4b03-812b-4a0ca14aad8d)
+[![x402scan](https://img.shields.io/badge/x402scan-442%20Live%20v2%20Endpoints-10b981)](https://www.x402scan.com/server/8f21c0d3-18da-4b03-812b-4a0ca14aad8d)
 [![Live Micro-APIs](https://img.shields.io/badge/Live%20Micro--APIs-182%20(%240.005--%240.05)-112A24)](https://ledger-and-loom.vercel.app/.well-known/agent-catalog.json)
 [![OpenAPI 3.1](https://img.shields.io/badge/OpenAPI-3.1-112A24)](https://ledger-and-loom.vercel.app/openapi.json)
 [![USDC Rails](https://img.shields.io/badge/USDC-Base%20eip155%3A8453-10b981)](https://ledger-and-loom.vercel.app/agent-apis/)
@@ -110,3 +110,8 @@ MIT
 - `/api/x402/pet-api-015-live-pet-uv-sunburn-paw-shade-advisory` (`$0.0061`) — Live Pet UV Sunburn & Paw Shade Advisory API
 - `/api/x402/pet-api-016-live-pet-fda-veterinary-drug-label-lookup` (`$0.0071`) — Live openFDA Veterinary Drug Adverse-Event Lookup API
 - `/api/x402/pet-api-017-live-pet-cold-windchill-hypothermia-risk` (`$0.0081`) — Live Pet Cold Wind-Chill & Hypothermia Risk API
+
+## Wave 81 Live Publishing, SEO, Manga & Asset Micro-APIs (`214` Live Micro-APIs · `436` Owned / `442` Across 6 x402 Manifests)
+
+- **Hearth & Line Press (`38` SKUs · `14` Live Micro-APIs · MCP `v1.7.0`):** `press-api-011-live-jsonld-schema-org-rich-snippet-audit` (`$0.0051`), `press-api-012-live-sitemap-robots-crawlability-audit` (`$0.0061`), `press-api-013-live-openlibrary-author-bibliography-lookup` (`$0.0071`), `press-api-014-live-article-citation-readability-structure-audit` (`$0.0081`)
+- **Koma & Ink Manga (`28` SKUs · `14` Live Micro-APIs · MCP `v1.6.0`):** `koma-api-011-live-manga-panel-aspect-bleed-print-audit` (`$0.0051`), `koma-api-012-live-favicon-manifest-app-icon-audit` (`$0.0061`), `koma-api-013-live-webfont-typography-loading-audit` (`$0.0071`), `koma-api-014-live-jikan-manga-trends-serialization-lookup` (`$0.0081`)
