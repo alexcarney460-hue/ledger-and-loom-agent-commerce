@@ -8,7 +8,7 @@
 Live **Coinbase x402 v2 (`PAYMENT-REQUIRED` / `PAYMENT-SIGNATURE`)** pay-per-call micro-APIs across **Crypto/DEX/OHLCV/DeFi**, **Global Weather & NWS Severe Alerts**, **Zero-Key Multi-Source Search (HN/arXiv/Wiki/GitHub)**, **Web Security/CSP/OIDC/GraphQL**, and **6 Remote MCP Servers** (all 5 owned stores `100/100` Grade `A` across 13 live auditors + full SEP-1649 `7/3/3` static MCP Server Cards + `8/8` hardened security headers) across **416 live Base mainnet USDC endpoints** (`182` live `$0.005–$0.05` micro-APIs — zero API keys, zero subscriptions, `< 2.2 KB` compact headers).
 
 > **Interactive Live API Playground + `$0.99` Developer Starter Kit (Instant ZIP — Python MCP client + Node x402 decoder + 126-SKU JSON/CSV dataset):** [ledger-and-loom.vercel.app/agent-api/#live-playground](https://ledger-and-loom.vercel.app/agent-api/#live-playground)
-> **Runnable `< 20`-Line Node & Python Auto-Upgrade Gist:** [gist.github.com/alexcarney460-hue/c3ef66afdacdee3187b4326cb5120efb](https://gist.github.com/alexcarney460-hue/c3ef66afdacdee3187b4326cb5120efb)
+> **Runnable `< 20`-Line Node & Python Auto-Upgrade Gist:** [gist.github.com/alexcarney460-hue/c3ef66afdacdee3187b4406cb5120efb](https://gist.github.com/alexcarney460-hue/c3ef66afdacdee3187b4406cb5120efb)
 
 ## 1. Highest-Demand Live Crypto/Orderbook/DeFi-Yield, Weather, Search & Security Micro-APIs (`$0.005–$0.05` Base USDC)
 
@@ -96,3 +96,17 @@ MIT
 - `agent-api-061-live-cookie-session-security-flags-audit` (`$0.0060`)
 - `agent-api-062-live-spf-dmarc-bimi-email-trust-audit` (`$0.0065`)
 - `agent-api-063-live-http-cache-cdn-waf-fingerprint-audit` (`$0.0075`)
+
+## Wave 80 Live Web & OAuth Security Micro-APIs (`106` Live APIs · `206` Total Endpoints · MCP `v1.26.0`)
+
+- `/api/x402/academy-api-103-live-csp-script-xss-posture-audit` (`$0.00515`) — Live CSP & XSS Script-Src Security Posture Audit
+- `/api/x402/academy-api-104-live-subresource-integrity-mixed-content-audit` (`$0.00615`) — Live Subresource Integrity (SRI) & Mixed-Content Audit
+- `/api/x402/academy-api-105-live-oauth-jwks-key-rotation-audit` (`$0.00715`) — Live OAuth/OIDC JWKS Key Rotation & Algorithm Audit
+- `/api/x402/academy-api-106-live-webhook-endpoint-headers-redirect-audit` (`$0.00815`) — Live Webhook Endpoint Headers, Redirect & Rate-Limit Audit
+
+## Wave 80 Live Weather, Air Quality & openFDA Veterinary Micro-APIs (`17` Live APIs · `38` Total Endpoints · MCP `v1.6.0`)
+
+- `/api/x402/pet-api-014-live-pet-air-quality-smoke-walk-safety` (`$0.0051`) — Live Pet Air Quality & Smoke Walk Safety API (Open-Meteo AQI/PM2.5)
+- `/api/x402/pet-api-015-live-pet-uv-sunburn-paw-shade-advisory` (`$0.0061`) — Live Pet UV Sunburn & Paw Shade Advisory API
+- `/api/x402/pet-api-016-live-pet-fda-veterinary-drug-label-lookup` (`$0.0071`) — Live openFDA Veterinary Drug Adverse-Event Lookup API
+- `/api/x402/pet-api-017-live-pet-cold-windchill-hypothermia-risk` (`$0.0081`) — Live Pet Cold Wind-Chill & Hypothermia Risk API
