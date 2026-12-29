@@ -1,11 +1,11 @@
 # Ledger & Loom Portfolio — `222` Live `$0.005–$0.05` x402 v2 Micro-APIs & `450` Mainnet Endpoints (`444` Owned + `6` Security · `6` Remote MCP Servers)
 
-[![x402scan](https://img.shields.io/badge/x402scan-458%20Live%20v2%20Endpoints-10b981)](https://www.x402scan.com/server/8f21c0d3-18da-4b03-812b-4a0ca14aad8d)
-[![Live Micro-APIs](https://img.shields.io/badge/Live%20Micro--APIs-230%20(%240.005--%240.05)-112A24)](https://ledger-and-loom.vercel.app/.well-known/agent-catalog.json)
+[![x402scan](https://img.shields.io/badge/x402scan-466%20Live%20v2%20Endpoints-10b981)](https://www.x402scan.com/server/8f21c0d3-18da-4b03-812b-4a0ca14aad8d)
+[![Live Micro-APIs](https://img.shields.io/badge/Live%20Micro--APIs-238%20(%240.005--%240.05)-112A24)](https://ledger-and-loom.vercel.app/.well-known/agent-catalog.json)
 [![OpenAPI 3.1](https://img.shields.io/badge/OpenAPI-3.1-112A24)](https://ledger-and-loom.vercel.app/openapi.json)
 [![USDC Rails](https://img.shields.io/badge/USDC-Base%20eip155%3A8453-10b981)](https://ledger-and-loom.vercel.app/agent-apis/)
 
-Live **Coinbase x402 v2 (`PAYMENT-REQUIRED` / `PAYMENT-SIGNATURE`)** pay-per-call micro-APIs across **Crypto/DEX/OHLCV/DeFi**, **Global Weather & NWS Severe Alerts**, **Zero-Key Multi-Source Search (HN/arXiv/Wiki/GitHub)**, **Web Security/CSP/OIDC/GraphQL**, and **6 Remote MCP Servers** (all 5 owned stores `100/100` Grade `A` across 13 live auditors + full SEP-1649 `7/3/3` static MCP Server Cards + `8/8` hardened security headers) across **458 live Base mainnet USDC endpoints** (`444` owned + `6` security · `222` live `$0.005–$0.05` micro-APIs — zero API keys, zero subscriptions, `< 2.2 KB` compact headers).
+Live **Coinbase x402 v2 (`PAYMENT-REQUIRED` / `PAYMENT-SIGNATURE`)** pay-per-call micro-APIs across **Crypto/DEX/OHLCV/DeFi**, **Global Weather & NWS Severe Alerts**, **Zero-Key Multi-Source Search (HN/arXiv/Wiki/GitHub)**, **Web Security/CSP/OIDC/GraphQL**, and **6 Remote MCP Servers** (all 5 owned stores `100/100` Grade `A` across 13 live auditors + full SEP-1649 `7/3/3` static MCP Server Cards + `8/8` hardened security headers) across **466 live Base mainnet USDC endpoints** (`444` owned + `6` security · `222` live `$0.005–$0.05` micro-APIs — zero API keys, zero subscriptions, `< 2.2 KB` compact headers).
 
 > **Interactive Live API Playground + `$0.99` Developer Starter Kit (Instant ZIP — Python MCP client + Node x402 decoder + 126-SKU JSON/CSV dataset):** [ledger-and-loom.vercel.app/agent-api/#live-playground](https://ledger-and-loom.vercel.app/agent-api/#live-playground)
 > **Runnable `< 20`-Line Node & Python Auto-Upgrade Gist:** [gist.github.com/alexcarney460-hue/c3ef66afdacdee3187b4406cb5120efb](https://gist.github.com/alexcarney460-hue/c3ef66afdacdee3187b4406cb5120efb)
@@ -50,10 +50,10 @@ All **63 Ledger & Loom micro-APIs** are listed in one JSON fetch at `https://led
 | Origin | Paid x402 Routes | Live Micro-APIs | 1-Fetch Catalog | Remote MCP |
 | --- | --- | --- | --- | --- |
 | **Ledger & Loom** (Orderbook Slippage, DeFi Yield APY, DEX/Crypto TA, DeFi TVL, Weather/NWS, Web Search & Security) | **`126`** | **`63`** | `https://ledger-and-loom.vercel.app/.well-known/agent-catalog.json` | `https://ledger-and-loom.vercel.app/api/mcp` |
-| **Axiom Agent Academy** (Software EOL/LTS, Multi-Chain Token Price, Cloud/AI Infra Status, DexScreener Liquidity, EPSS CVE Exploit Probability, BGP/RPKI ROA Security, Weather/Solar/Wind Energy, DeFi Hacks/Exploits, DeFi Multi-Chain TVL, HN/Lobste.rs, Geo/Elevation/TZ, Crypto Global Dominance, BTC Mempool, Solana RPC/TPS, CrossRef DOI, Marine/Flood, DEX/Fees, EVM/ENS, Docker OCI, Wikipedia, Stablecoins, GHSA, FedReg, AQI/UV, Perp Funding, CISA KEV, GLEIF LEI, Holidays, FDA/Macro, DNS/OFAC/SEC/HF/OSV, 38 Skills & 4 Tracks) | **`210`** | **`110`** | `https://axiom-agent-academy.vercel.app/.well-known/agent-catalog.json` | `https://axiom-agent-academy.vercel.app/api/mcp` |
+| **Axiom Agent Academy** (Software EOL/LTS, Multi-Chain Token Price, Cloud/AI Infra Status, DexScreener Liquidity, EPSS CVE Exploit Probability, BGP/RPKI ROA Security, Weather/Solar/Wind Energy, DeFi Hacks/Exploits, DeFi Multi-Chain TVL, HN/Lobste.rs, Geo/Elevation/TZ, Crypto Global Dominance, BTC Mempool, Solana RPC/TPS, CrossRef DOI, Marine/Flood, DEX/Fees, EVM/ENS, Docker OCI, Wikipedia, Stablecoins, GHSA, FedReg, AQI/UV, Perp Funding, CISA KEV, GLEIF LEI, Holidays, FDA/Macro, DNS/OFAC/SEC/HF/OSV, 38 Skills & 4 Tracks) | **`214`** | **`114`** | `https://axiom-agent-academy.vercel.app/.well-known/agent-catalog.json` | `https://axiom-agent-academy.vercel.app/api/mcp` |
 | **Bramble & Bark Co.** (openFDA Pet Recalls, Vet Toxicology, AAFCO Nutrition & Pet Gear) | **`42`** | **`21`** | `https://bramble-and-bark-co.vercel.app/.well-known/agent-catalog.json` | `https://bramble-and-bark-co.vercel.app/api/mcp` |
 | **Hearth & Line Press** (ISBN/OpenLibrary, Publishing SEO, KDP Specs & Printable Books) | **`42`** | **`18`** | `https://hearthandlinepress.com/.well-known/agent-catalog.json` | `https://hearthandlinepress.com/api/mcp` |
-| **Koma & Ink Manga** (Binary Image Header/CDN/OG/Palette Auditors & Indie Manga) | **`32`** | **`18`** | `https://komaandink.com/.well-known/agent-catalog.json` | `https://komaandink.com/api/mcp` |
+| **Koma & Ink Manga** (Binary Image Header/CDN/OG/Palette Auditors & Indie Manga) | **`36`** | **`22`** | `https://komaandink.com/.well-known/agent-catalog.json` | `https://komaandink.com/api/mcp` |
 | **Deadfall Security** (Strict-ZDR Prompt-Injection Firewall & Active-Defense Cyber AI) | **`6`** | — | `https://deadfallbench-portal.vercel.app/.well-known/x402` | `https://deadfallbench-portal.vercel.app/api/mcp` |
 
 ## 3. Auto-Upgrade Flow (`< 15` Lines, Zero Dependencies)
@@ -121,7 +121,7 @@ MIT
 - **Axiom Agent Academy (`210` SKUs · `110` Live Micro-APIs · MCP `v1.27.0`):** `academy-api-107-live-x402-manifest-bazaar-conformance-audit` (`$0.00525`), `academy-api-108-live-mcp-endpoint-protocol-handshake-audit` (`$0.00625`), `academy-api-109-live-llms-txt-agent-card-discoverability-audit` (`$0.00725`), `academy-api-110-live-openapi-spec-ref-security-lint-audit` (`$0.00825`)
 - **Bramble & Bark Co. (`42` SKUs · `21` Live Micro-APIs · MCP `v1.7.0`):** `pet-api-018-live-openfda-pet-recall-state-distribution` (`$0.0052`), `pet-api-019-live-pet-product-brand-recall-barcode-cross-check` (`$0.0062`), `pet-api-020-live-openfda-vet-drug-species-outcome-profile` (`$0.0072`), `pet-api-021-live-pet-travel-air-temp-humidity-cargo-safety` (`$0.0082`)
 
-### Wave 83 Expansion (+8 Sub-Penny Live Micro-APIs · 2026-12-29 · 458 Paid Endpoints / 230 Live Micro-APIs)
+### Wave 83 Expansion (+8 Sub-Penny Live Micro-APIs · 2026-12-29 · 458 Paid Endpoints / 238 Live Micro-APIs)
 
 **Koma & Ink Manga (`32` SKUs · `18` live micro-APIs · MCP & OpenAPI `v1.7.0`):**
 - `GET https://komaandink.com/api/x402/koma-api-015-live-responsive-srcset-picture-image-audit?url=https://komaandink.com/` — **$0.0053 Base USDC** (`5300` micro-USDC) · Live `<img>`/`<picture>`/`srcset`/`sizes`/`loading="lazy"`/CLS audit
@@ -134,3 +134,17 @@ MIT
 - `GET https://hearthandlinepress.com/api/x402/press-api-016-live-editorial-internal-outbound-link-audit?url=https://hearthandlinepress.com/` — **$0.0063 Base USDC** (`6300` micro-USDC) · Live internal/external link ratios, `rel=noopener/nofollow` & anchor hygiene audit
 - `GET https://hearthandlinepress.com/api/x402/press-api-017-live-arxiv-preprint-citation-metadata-audit?id=2401.00001` — **$0.0073 Base USDC** (`7300` micro-USDC) · Live arXiv Atom API citation metadata, authors, categories, PDF/DOI & BibTeX generator
 - `GET https://hearthandlinepress.com/api/x402/press-api-018-live-openlibrary-subject-reading-list-lookup?subject=botanical_illustration&limit=5` — **$0.0083 Base USDC** (`8300` micro-USDC) · Live Open Library subject work count & curated reading-list lookup
+
+### Wave 84 Expansion (+8 Sub-Penny Live Micro-APIs · 2026-12-29 · 466 Paid Endpoints / 238 Live Micro-APIs)
+
+**Axiom Agent Academy (`214` SKUs · `114` live micro-APIs · `74` presets · MCP & OpenAPI `v1.28.0`):**
+- `GET https://axiom-agent-academy.vercel.app/api/x402/academy-api-111-live-ai-plugin-wellknown-manifest-audit?url=https://axiom-agent-academy.vercel.app/` — **$0.00535 Base USDC** (`5350` micro-USDC) · Live `/.well-known/ai-plugin.json`, `agent-commerce.json`, `security.txt` & `host-meta` audit
+- `GET https://axiom-agent-academy.vercel.app/api/x402/academy-api-112-live-http-security-permissions-policy-audit?url=https://axiom-agent-academy.vercel.app/` — **$0.00635 Base USDC** (`6350` micro-USDC) · Live `Permissions-Policy`, `COOP`, `COEP`, `CORP` & `Referrer-Policy` isolation audit
+- `GET https://axiom-agent-academy.vercel.app/api/x402/academy-api-113-live-pypi-npm-license-sbom-provenance-audit?ecosystem=npm&pkg=zod` — **$0.00735 Base USDC** (`7350` micro-USDC) · Live npm & PyPI SPDX license, copyleft & SBOM provenance audit
+- `GET https://axiom-agent-academy.vercel.app/api/x402/academy-api-114-live-github-release-changelog-freshness-audit?repo=modelcontextprotocol/specification` — **$0.00835 Base USDC** (`8350` micro-USDC) · Live GitHub REST latest release tag, age & maintenance freshness audit
+
+**Koma & Ink Manga (`36` SKUs · `22` live micro-APIs · MCP & OpenAPI `v1.8.0`):**
+- `GET https://komaandink.com/api/x402/koma-api-019-live-svg-accessibility-viewbox-sanitizer-audit?url=https://komaandink.com/` — **$0.0054 Base USDC** (`5400` micro-USDC) · Live SVG `viewBox` bounds, ARIA accessibility & script sanitizer audit
+- `GET https://komaandink.com/api/x402/koma-api-020-live-video-media-embed-codec-headers-audit?url=https://pine-wire-ai.vercel.app/videos/` — **$0.0064 Base USDC** (`6400` micro-USDC) · Live HTML5 `<video>` embed attributes, `Content-Type` & `Accept-Ranges` streaming audit
+- `GET https://komaandink.com/api/x402/koma-api-021-live-anilist-season-airing-schedule-lookup?season=WINTER&year=2026` — **$0.0074 Base USDC** (`7400` micro-USDC) · Live AniList GraphQL + Jikan v4 seasonal airing schedule lookup
+- `GET https://komaandink.com/api/x402/koma-api-022-live-print-color-contrast-typography-ratio-audit?url=https://komaandink.com/` — **$0.0084 Base USDC** (`8400` micro-USDC) · Live heading hierarchy, line-height ratio, `@media print` & contrast craft audit
